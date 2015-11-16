@@ -4,12 +4,30 @@ this wiki contains a quick intruduction how to use the xsockets.controller provi
 
 At the moment there is no bower, npm nor Nuget packages created for the xsocketsangularJS provider, you will need to grab it here.
 
-### How to reference the provider
+### How to configure the provider
 
-Just a simple example
+    angular.module("exampleApp", ["ngRoute", "exampleControllers", "xsockets"]);
 
-`  <script src="~/Scripts/angular.js"></script>`
-  `<script src="~/Scripts/angular-route.js"></script>`
-  `<script src="~/app/providers/xsockets.controller.min.js"></script>`
-  `<script src="~/app/controllers/controllers.js"></script>``
+angular.module("exampleApp").config(['$routeProvider', 'xsocketsControllerProvider',
+  function ($routeProvider, xsocketsControllerProvider) {
 
+      xsocketsControllerProvider.open("ws://" + location.host);
+
+      $routeProvider.
+          when('/goat', {
+              templateUrl: 'app/partials/goat.html',
+              controller: 'goatController'
+          }).
+        when('/foo', {
+            templateUrl: 'app/partials/foo.html',
+            controller: 'fooController'
+        }).
+          when('/bar', {
+              templateUrl: 'app/partials/bar.html',
+              controller: 'barController'
+          }).
+
+        otherwise({
+            redirectTo: '/foo'
+        });
+  }]);
