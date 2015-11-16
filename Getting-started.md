@@ -8,7 +8,7 @@ At the moment there is no bower, npm nor Nuget packages created for the xsockets
 
 `angular.module("exampleApp", ["ngRoute", "exampleControllers", "xsockets"]);
 
-angular.module("exampleApp").config(['$routeProvider', 'xsocketsControllerProvider',
+ angular.module("exampleApp").config(['$routeProvider', 'xsocketsControllerProvider',
   function ($routeProvider, xsocketsControllerProvider) {
 
       xsocketsControllerProvider.open("ws://" + location.host);
