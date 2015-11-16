@@ -6,7 +6,7 @@ At the moment there is no bower, npm nor Nuget packages created for the xsockets
 
 ### How to configure the provider
 
-    angular.module("exampleApp", ["ngRoute", "exampleControllers", "xsockets"]);
+`angular.module("exampleApp", ["ngRoute", "exampleControllers", "xsockets"]);
 
 angular.module("exampleApp").config(['$routeProvider', 'xsocketsControllerProvider',
   function ($routeProvider, xsocketsControllerProvider) {
@@ -30,4 +30,4 @@ angular.module("exampleApp").config(['$routeProvider', 'xsocketsControllerProvid
         otherwise({
             redirectTo: '/foo'
         });
-  }]);
+  }]);`
