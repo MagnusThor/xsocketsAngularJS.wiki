@@ -1,10 +1,25 @@
 # xsocketsAngularJS provider - wiki & quick guide
 
-You will find source code for the angular JS provider for XSockets.NET here - [https://github.com/MagnusThor/xsocketsAngularJS/tree/master/src](https://github.com/MagnusThor/xsocketsAngularJS/tree/master/src)
+You will find source code for the angularJS provider for XSockets.NET here - [https://github.com/MagnusThor/xsocketsAngularJS/tree/master/src](https://github.com/MagnusThor/xsocketsAngularJS/tree/master/src)
+
 
 Please ,visit http://xsockets.net for the latest information about XSocket.NET.
 
 _Note. This is not an offical XSockets.NET angular provider._
+
+###Browser compatibility
+
+
+- Google Chrome (Mac,PC, Linux (Chromebook))
+- Opera
+- Firefox
+- IE 11
+- Safari (iOS,Mac)
+- Andriod browser
+
+As Safari for Windows lack support for the WebSockets RFC644 protocol implementation the provider will not work in that particular browser.
+
+The provider is tested on this example [http://magnusthor.github.io/xsocketsAngularJS/#/monky](http://magnusthor.github.io/xsocketsAngularJS/#/monky))
 
 
 ###Just an quick example
